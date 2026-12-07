@@ -11,6 +11,11 @@
 - [文章](https://me.asdtw.org/articles.html)：倡議現場的心得與思考
 - [贊助我的倡議行動](https://me.asdtw.org/sponsor.html)
 
+## 🌱 我參與的網站
+
+- **[福爾摩沙自閉大公社（asdtw.org）](https://asdtw.org)**：以身心障礙者與性別、性傾向少數為主體的 Discord 社群，創立於 2026 年 7 月 31 日，在線上互相支持，也一起參與社會運動。
+- **[《不是社工的社工》Podcast（sw.asdtw.org）](https://sw.asdtw.org)**：我與馬尾共同主持的節目，把「從 A 想到 B」的思考過程完整說清楚，網站附每集逐字稿。
+
 ## 🛠 程式專案
 
 - **OuO Bot**：Discord 機器人，營運五年，約 4,800 個群組使用中
