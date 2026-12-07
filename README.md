@@ -26,6 +26,6 @@
 
 ## 📬 其他地方找到我
 
-🔗 [Linktree](https://linktr.ee/ivantw829) ・ 🦋 [Bluesky](https://bsky.app/profile/ouoc.net) ・ 🧵 [Threads](https://www.threads.com/@yian.earth) ・ ▶️ [YouTube](https://www.youtube.com/channel/UCvTDRWA06FqA7SXe5jkCEWw) ・ 💬 [Discord](https://discord.gg/b8BwFtv3C9)
+🧵 [Threads](https://www.threads.com/@yian.earth) ・ 🦋 [Bluesky](https://bsky.app/profile/ouoc.net) ・ 🌱 [福爾摩沙自閉大公社](https://asdtw.org) ・ 🎙 [不是社工的社工](https://sw.asdtw.org)
 
 <sub>個人發言僅代表個人立場，與所屬團體無關。</sub>
