@@ -31,7 +31,7 @@
 | [keyboard-test](https://github.com/ivantw829/keyboard-test) | 鍵盤按鍵診斷網頁，即時檢測各按鍵的觸發狀態，用來排查無反應或誤觸的按鍵 | [線上使用](https://ivantw829.github.io/keyboard-test/) |
 | [claude-queue](https://github.com/ivantw829/claude-queue) | 非官方 Chrome 擴充功能，claude.ai 用量達上限時保存訊息，額度重置後協助送出 | [專案網頁](https://ivantw829.github.io/claude-queue/) |
 | [gemini-queue](https://github.com/ivantw829/gemini-queue) | Chrome 擴充功能，gemini.google.com 用量達上限時保存訊息，額度重置後協助送出 | [專案網頁](https://ivantw829.github.io/gemini-queue/) |
-| [chatgpt-queue](https://github.com/ivantw829/chatgpt-queue) | 非官方 Chrome 擴充功能，chatgpt.com 用量達上限時保存訊息，額度重置後協助送出。尚未在實際碰到上限時驗證，徵求接手 | [交接說明](https://github.com/ivantw829/chatgpt-queue/blob/main/HANDOFF.md) |
+| [chatgpt-queue](https://github.com/ivantw829/chatgpt-queue) | 非官方 Chrome 擴充功能，chatgpt.com 用量達上限時保存訊息，額度重置後協助送出。尚未在實際碰到上限時驗證，徵求接手 | [專案網頁](https://ivantw829.github.io/chatgpt-queue/) |
 | [gcal-fulltext](https://github.com/ivantw829/gcal-fulltext) | Chrome 擴充功能，讓 Google 日曆被截斷的活動標題完整顯示 | 原始碼 |
 | [election-prediction-bot](https://github.com/ivantw829/election-prediction-bot) | 2026 九合一縣市長結果預測 Discord 機器人，有按鈕投票與開票後的個人成績查詢 | 原始碼 |
 
