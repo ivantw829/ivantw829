@@ -27,7 +27,7 @@
 | 專案 | 用途 | 使用 |
 | --- | --- | --- |
 | [找管區](https://github.com/ivantw829/guanqu) | 手機優先的網頁，定位目前位置後查出歸哪個派出所與分局管，並在地圖上畫出推估的轄區範圍，位置只在瀏覽器裡計算、不會上傳 | [線上使用](https://cop.asdtw.org/) |
-| [解放倡議手帳（Liberation Advocacy Notebook）](https://github.com/ivantw829/LUVSIC) | 注重隱私、離線優先的個人節律記錄與覺察工具，支援計時記錄、日曆與趨勢統計、本機 PIN 密碼鎖及 JSON／Excel 匯出，資料只存在自己的裝置上。自 v0.1.0 起接手維護 | [線上使用](https://liberate.asdtw.org/)、[專案介紹](https://liberate.asdtw.org/intro/) |
+| [解放倡議手帳（Liberation Advocacy Notebook／解放アドボカシー手帳）](https://github.com/ivantw829/LUVSIC) | 注重隱私、離線優先的個人節律記錄與覺察工具，支援計時記錄、日曆與趨勢統計、本機 PIN 密碼鎖及 JSON／Excel 匯出，資料只存在自己的裝置上。自 v0.1.0 起接手維護 | [線上使用](https://liberate.asdtw.org/)、[專案介紹](https://liberate.asdtw.org/intro/) |
 | [字幕校對](https://github.com/ivantw829/subtitle-proofreader) | 單檔網頁工具，載入影音、Whisper 產生的 SRT 字幕與 AI 待確認清單後人工校對，檔案不離開本機瀏覽器 | [線上使用](https://cc.asdtw.org)、[教學](https://me.asdtw.org/articles/subtitle-proofreader-guide) |
 | [看我說](https://github.com/ivantw829/kan-wo-shuo) | 打字後以大字全螢幕顯示的輔助溝通網頁，適合筆談、吵雜環境或不便口語表達的情境 | [線上使用](https://ivantw829.github.io/kan-wo-shuo/) |
 | [keyboard-test](https://github.com/ivantw829/keyboard-test) | 鍵盤按鍵診斷網頁，即時檢測各按鍵的觸發狀態，用來排查無反應或誤觸的按鍵 | [線上使用](https://ivantw829.github.io/keyboard-test/) |
